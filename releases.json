@@ -1,5 +1,5 @@
 {
-  "expires": 1798037978,
+  "expires": 1798645812,
   "releases": [
     {
       "advisory": null,
@@ -36,5 +36,5 @@
     }
   ],
   "schema": 1,
-  "serial": 1795445978
+  "serial": 1796053812
 }
